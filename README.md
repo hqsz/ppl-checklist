@@ -1,4 +1,4 @@
-# ppl-checklists
+# ppl-checklist
 
 Private checklist cards for the `ppl` plugin's checking agents. This repository is the knowledge; the plugin is only the machinery.
 
@@ -12,17 +12,17 @@ Folders under one agent are split along a single axis so that every card has exa
 
 ### golem (robustness): by what goes wrong
 
-| Folder | The failure |
+| Folder | What has to happen for the failure to show |
 |---|---|
 | `slow-or-down/` | The other side is slow or not there |
 | `partial/` | The work stopped partway |
 | `repeated/` | The same work ran twice |
 | `concurrent/` | Two ran at the same time |
-| `always/` | Nothing has to go wrong: it fails whenever it runs, though it compiles and mocked tests pass |
+| `always/` | Nothing: it is wrong whenever it runs, whether it fails outright or does something other than the agreed specification, though it compiles and mocked tests pass |
 
-Folders to add when the first card needs them: `bad-input/` (input nobody expected), `contract/` (behavior differs from the agreed specification).
+Folders to add when the first card needs them: `bad-input/` (input nobody expected arrived).
 
-A card that fits two folders goes where its main failure scenario is.
+A card that seems to fit two folders is asking about two failures: split it into two cards.
 
 ### salamander (performance): by what is wasted
 
